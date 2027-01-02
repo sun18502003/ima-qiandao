@@ -84,3 +84,4 @@
 {"date":"2026-12-29","error":"[错误] 刷新登录失败: code=41 msg=type:business, code:41, msg:登录失败，请重新登录, caused by type:business, code:110031, msg:refresh key expired"}
 {"date":"2026-12-31","error":"[错误] 刷新登录失败: code=41 msg=type:business, code:41, msg:登录失败，请重新登录, caused by type:business, code:110031, msg:refresh key expired"}
 {"date":"2027-01-01","error":"[错误] 刷新登录失败: code=41 msg=type:business, code:41, msg:登录失败，请重新登录, caused by type:business, code:110031, msg:refresh key expired"}
+{"date":"2027-01-02","error":"[错误] 刷新登录失败: code=41 msg=type:business, code:41, msg:登录失败，请重新登录, caused by type:business, code:110031, msg:refresh key expired"}
